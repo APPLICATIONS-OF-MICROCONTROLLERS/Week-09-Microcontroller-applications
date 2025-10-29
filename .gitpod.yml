@@ -1,8 +1,0 @@
-image: espressif/idf:v5.1.2
-tasks:
-  - init: echo "ESP-IDF environment ready"
-    command: idf.py --version
-
-vscode:
-  extensions:
-    - espressif.esp-idf-extension
