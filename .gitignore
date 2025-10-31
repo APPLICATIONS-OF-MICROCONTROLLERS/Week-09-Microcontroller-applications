@@ -1,0 +1,35 @@
+# Build output
+build
+
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake-build-*/
+
+# Ninja build
+*.ninja
+.ninja_deps
+.ninja_log
+
+# ESP-IDF config
+sdkconfig.old
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# System/temp
+*.log
+*.tmp
+*.bak
+*.orig
+*.swp
+*.swo
+*.DS_Store
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
